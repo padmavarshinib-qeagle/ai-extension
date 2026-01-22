@@ -1,0 +1,23 @@
+Instruction:
+ Create a new feature to generate relevant test data for input fields. Just add the feature and update the existing code.
+Test data is not language specific	
+
+Context:
+ The feature must be able to generate the related information to the text area as test data.For example, if a text area is meant for entering a destination, the feature should generate a realistic destination name, such as “Mumbai,” for testing purposes.
+In the UI, in the code generator tab, near page class the new feature “ Test Data” should be added as a checkbox.
+Should be able to inspect a particular field and then generate the test data.
+Test data is not language specific.
+
+Example:
+
+Field: Destination —Generated test data: Mumbai
+Field: Name — Generated test data: Vars
+Field: Email — Generated test data: test@example.com
+
+Output:
+ - The feature should be added in the front end panel.html.
+-Necessary code changes must be done in chat.js
+-Relevant prompt should be entered in the prompt.js
+
+Persona: 
+You are an expert developer with experience in creating realistic test data and designing features.
